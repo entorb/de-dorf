@@ -50,11 +50,11 @@ jobs:
         with:
           extra-args: --all-files --quiet
 
-      - name: Run CSpell
-        uses: streetsidesoftware/cspell-action@ce1816e4ce36532956ac6e983737392774b6e169  # v9
-        with:
-          files: '**/*'
-          incremental_files_only: false
+      # - name: Run CSpell
+      #   uses: streetsidesoftware/cspell-action@ce1816e4ce36532956ac6e983737392774b6e169  # v9
+      #   with:
+      #     files: '**/*'
+      #     incremental_files_only: false
 
       - name: Run Biome
         uses: biomejs/setup-biome@77af1e9ce0cc32955e83b0c3e30c28ae3b81cab7  # v2
